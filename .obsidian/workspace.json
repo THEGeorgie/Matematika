@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "e35798416977de68",
+        "id": "816b6f80fa7216d7",
         "type": "tabs",
         "children": [
           {
-            "id": "7112214ee63b5453",
+            "id": "29c8793edb02a87b",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -184,8 +184,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "36ba18368dd4c3ea",
+  "active": "29c8793edb02a87b",
   "lastOpenFiles": [
+    "Tor1/TOR1 - vaje.pdf",
+    "Tor1/to1_mnozice.rnote",
+    "Tor1/TCS1-practice-exam.pdf",
+    "Tor1/tor1_preverjanje_kolokvij.rnote",
+    "Tor1/tor1_vajeMnozice.rnote",
+    "Tor1/tor1_vaje1.rnote",
     "Algebra/Vaje1_rac_op_dn.pdf",
     "Algebra/Vaje1_rac_op.pdf",
     "Algebra/Algebra_racunski_del.rnote",
@@ -194,12 +200,6 @@
     "Analiza/Analiza1_arhiv_25_26(1)/Analiza1_k1.pdf",
     "Algebra",
     "Analiza/2D_Cartesian_Coordinates.svg",
-    "Analiza/Zapiski_16_10_2026.pdf",
-    "Analiza/Zapiski_6_11_2026.pdf",
-    "Analiza/zapiski predavanj_v3.0.pdf",
-    "Analiza/Vaje(26)_merged.pdf",
-    "Analiza/Vaje(1).pdf",
-    "Analiza/Povzetek 1.pdf",
     "README.md"
   ]
 }
